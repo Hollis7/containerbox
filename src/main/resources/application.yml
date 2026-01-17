@@ -1,0 +1,12 @@
+container:
+  solution: -1
+  topLength: 244
+  bottomLength: 300
+  sideWidth1: 213
+  sideWidth2: 244
+  depth: 230
+
+goods:
+  length: 60
+  width: 50
+  depth: 40
